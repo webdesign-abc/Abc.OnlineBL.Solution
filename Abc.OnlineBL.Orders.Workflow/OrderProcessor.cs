@@ -3195,6 +3195,7 @@ namespace Abc.OnlineBL.Orders.Workflow
                                         orderDetail.ProductID = ProductSettings.KeyCollectionForPhotographyJobs;
                                         orderDetail.Qty = 1;
                                         orderDetail.Price = pickUpKeyPrice;
+                                        orderDetail.SubTotal = orderDetail.Qty * orderDetail.Price;
                                         orderDetail.GST = pickUpKeyPrice * new decimal(0.1);
                                         orderDetail.Total = pickUpKeyPrice * new decimal(1.1);
 
@@ -3303,6 +3304,7 @@ namespace Abc.OnlineBL.Orders.Workflow
                                                     orderDetail.ProductID = ProductSettings.KeyCollectionForPhotographyJobs;
                                                     orderDetail.Qty = 1;
                                                     orderDetail.Price = pickUpKeyPrice;
+                                                    orderDetail.SubTotal = orderDetail.Qty * orderDetail.Price;
                                                     orderDetail.GST = pickUpKeyPrice * new decimal(0.1);
                                                     orderDetail.Total = pickUpKeyPrice * new decimal(1.1);
 
@@ -3444,6 +3446,7 @@ namespace Abc.OnlineBL.Orders.Workflow
                                                 orderDetail.ProductID = ProductSettings.KeyCollectionForPhotographyJobs;
                                                 orderDetail.Qty = 1;
                                                 orderDetail.Price = (decimal)27.27;
+                                                orderDetail.SubTotal = orderDetail.Qty * orderDetail.Price;
                                                 orderDetail.GST = (decimal)2.73;
                                                 orderDetail.Total = (decimal)30.00;
 
@@ -3585,6 +3588,7 @@ namespace Abc.OnlineBL.Orders.Workflow
                                                         orderDetail.ProductID = ProductSettings.KeyCollectionForPhotographyJobs;
                                                         orderDetail.Qty = 1;
                                                         orderDetail.Price = (decimal)27.27;
+                                                        orderDetail.SubTotal = orderDetail.Qty * orderDetail.Price;
                                                         orderDetail.GST = (decimal)2.73;
                                                         orderDetail.Total = (decimal)30.00;
 

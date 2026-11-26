@@ -1647,7 +1647,7 @@ namespace Abc.OnlineBL.Service.Implementation
             }
             catch (Exception ex)
             {
-                string message = string.Format("Error occured in 'GetProductImageFileList'. productId:{0}", productId);
+                string message = string.Format("Error occured in 'GetProductImageFileList'. productId: {0}", productId);
                 Logger.Exception(ex, message);
                 throw;
             }
@@ -1673,7 +1673,7 @@ namespace Abc.OnlineBL.Service.Implementation
             }
             catch (Exception ex)
             {
-                string message = string.Format("Error occured in 'GetProductSpecSheetFileList'. productId:{0}", productId);
+                string message = string.Format("Error occured in 'GetProductSpecSheetFileList'. productId: {0}", productId);
                 Logger.Exception(ex, message);
                 throw;
             }
@@ -2052,7 +2052,7 @@ namespace Abc.OnlineBL.Service.Implementation
             }
             catch (Exception ex)
             {
-                Logger.Exception(ex, "Error occured in 'GetPriceListDetailsByPriceListIDAndProductID'. ProductId:{0}, PriceListID{1}.", productId, priceListId);
+                Logger.Exception(ex, "Error occured in 'GetPriceListDetailsByPriceListIDAndProductID'. ProductId: {0}, PriceListID: {1}.", productId, priceListId);
                 throw;
             }
         }

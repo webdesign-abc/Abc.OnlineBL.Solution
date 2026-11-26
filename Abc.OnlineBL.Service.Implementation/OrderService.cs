@@ -1882,7 +1882,7 @@ namespace Abc.OnlineBL.Service.Implementation
 
                                                     if (sendJobsheet)
                                                     {
-                                                        ctx.FrontOffice_ServiceQueueAdd("PrintJobsheet", "OrderID=" + orderID, 0, 2, null, @"\\adbb\stockboarddepot", null, null, "Online Order Processor", 2);
+                                                        ctx.FrontOffice_ServiceQueueAdd("PrintJobsheet", "OrderID=" + orderID, 0, 2, null, @"\\adbb\HP-Boards", null, null, "Online Order Processor", 2);
                                                     }
                                                     else
                                                     {

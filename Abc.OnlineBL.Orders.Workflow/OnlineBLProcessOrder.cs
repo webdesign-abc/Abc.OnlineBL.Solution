@@ -1425,7 +1425,7 @@ namespace Abc.OnlineBL.Orders.Workflow
         private void BoardAccessoryCheck_ExecuteCode(object sender, EventArgs e)
         {
             if (orderDataExchange.PropertyOrder.OrderHasBoard() == false && orderDataExchange.PropertyOrder.OrderHasStockboardIncludePackageCheck() == false
-                && (orderDataExchange.PropertyOrder.OrderHasOverlay() == true || orderDataExchange.PropertyOrder.OrderHasBoardOverlay() == true)
+                && (orderDataExchange.PropertyOrder.OrderHasOverlayExcludeDeliverProduct() == true || orderDataExchange.PropertyOrder.OrderHasBoardOverlay() == true)
                 && orderDataExchange.Client.Manager.IsWorkshop && orderDataExchange.PropertyOrder.OrderHasCustomOverlayInstalled() == false)
             {
 

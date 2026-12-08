@@ -163,6 +163,7 @@ namespace Abc.OnlineBL.Entities.Model
         public const string ConCostiWollongong = "COCON";
         public const string InHouse = "INHOU";
         public const string GarryPrince = "GAPNEW";
+        public const string WorkshopNewcastle = "WNEWCAST";
 
     }
 

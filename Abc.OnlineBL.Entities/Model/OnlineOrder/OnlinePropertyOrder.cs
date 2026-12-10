@@ -1452,7 +1452,8 @@ namespace Abc.OnlineBL.Entities.Model.OnlineOrder
                     || anItem.ProductId == 18243 || anItem.ProductId == 19633 || anItem.ProductId == 19797 || anItem.ProductId == 19798
                     || anItem.ProductId == 19936 || anItem.ProductId == 20017 || anItem.ProductId == 20301 || anItem.ProductId == 20400
                     || anItem.ProductId == 20428 || anItem.ProductId == 20647 || anItem.ProductId == 21044 || anItem.ProductId == 20976 
-                    || anItem.ProductId == 21035 || anItem.ProductId == 20896 || anItem.ProductId == 20897 || anItem.ProductId == 20898)
+                    || anItem.ProductId == 21035 || anItem.ProductId == 20896 || anItem.ProductId == 20897
+                    || anItem.ProductId == 21193)
                 {
                     ret = true;
                     break;
@@ -1472,7 +1473,8 @@ namespace Abc.OnlineBL.Entities.Model.OnlineOrder
                                 || contentProductItem.ProductId == 18243 || contentProductItem.ProductId == 19633 || contentProductItem.ProductId == 19797 || contentProductItem.ProductId == 19798
                                 || contentProductItem.ProductId == 19936 || contentProductItem.ProductId == 20017 || contentProductItem.ProductId == 20301 || contentProductItem.ProductId == 20400
                                 || contentProductItem.ProductId == 20428 || contentProductItem.ProductId == 20647 || contentProductItem.ProductId == 21044 || contentProductItem.ProductId == 20976
-                                || contentProductItem.ProductId == 21035 || contentProductItem.ProductId == 20896 || contentProductItem.ProductId == 20897 || contentProductItem.ProductId == 20898)
+                                || contentProductItem.ProductId == 21035 || contentProductItem.ProductId == 20896 || contentProductItem.ProductId == 20897 || contentProductItem.ProductId == 20898
+                                || contentProductItem.ProductId == 21193)
                             {
                                 ret = true;
                                 break;
@@ -1902,6 +1904,23 @@ namespace Abc.OnlineBL.Entities.Model.OnlineOrder
                 {
                     ret = true;
                     break;
+                }
+            }
+            return ret;
+        }
+
+        public bool OrderHasOverlayExcludeDeliverProduct()
+        {
+            bool ret = false;
+            foreach (CartItem anItem in Cart)
+            {
+                if (anItem.TypeId == ProductTypes.Overlay)
+                {
+                    if (anItem.ProductId != 21193)
+                    {
+                        ret = true;
+                        break;
+                    }
                 }
             }
             return ret;

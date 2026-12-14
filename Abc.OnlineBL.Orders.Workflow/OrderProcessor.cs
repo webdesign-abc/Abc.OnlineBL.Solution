@@ -325,7 +325,7 @@ namespace Abc.OnlineBL.Orders.Workflow
                         }
 
                         //Add flag holder logic For Workshop Manager and Newcastle Regional Manager
-                        if (isWorkshop || nOrder.ManagerId == ManagerSettings.GarryPrince)
+                        if (isWorkshop || nOrder.ManagerId == ManagerSettings.WorkshopNewcastle)
                         {
                             ClientsPref cp = (from c in ctx.ClientsPrefs
                                               where c.ClientId == nOrder.ClientId && c.PrefID == ClientsPref.FlagHolderOnAllBoard
@@ -1494,7 +1494,7 @@ namespace Abc.OnlineBL.Orders.Workflow
                         }
 
                         //Add flag holder logic for Newcastle Regional Manager
-                        if (nSBOrder.ManagerID == ManagerSettings.GarryPrince)
+                        if (nSBOrder.ManagerID == ManagerSettings.WorkshopNewcastle)
                         {
                             ClientsPref cpflag = (from c in ctx.ClientsPrefs
                                                   where c.ClientId == nSBOrder.ClientId && c.PrefID == ClientsPref.FlagHolderOnAllBoard

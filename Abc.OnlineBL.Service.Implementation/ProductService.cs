@@ -1621,7 +1621,7 @@ namespace Abc.OnlineBL.Service.Implementation
             }
             catch (Exception ex)
             {
-                string message = string.Format("Error occured in 'GetProductImageByFileName'. fileName:{0}", fileName);
+                string message = string.Format("Error occured in 'GetProductImageByFileName'. fileName: {0}", fileName);
                 Logger.Exception(ex, message);
                 throw;
             }
@@ -2090,7 +2090,7 @@ namespace Abc.OnlineBL.Service.Implementation
             }
             catch (Exception ex)
             {
-                string message = string.Format("Error occured in 'GetPropertyById'. propertyID:{0}", propertyID);
+                string message = string.Format("Error occured in 'GetPropertyById'. propertyID: {0}", propertyID);
                 Logger.Exception(ex, message);
                 throw;
             }

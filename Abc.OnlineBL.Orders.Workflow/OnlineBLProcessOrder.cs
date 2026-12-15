@@ -728,7 +728,6 @@ namespace Abc.OnlineBL.Orders.Workflow
                             }
                             else
                             {
-
                                 foreach (PackageContentProduct contentProductItem in pgkitem.Products)
                                 {
                                     int templateProductId = contentProductItem.SelectedDIYTemplateId;
@@ -1390,7 +1389,6 @@ namespace Abc.OnlineBL.Orders.Workflow
 
             if (orderDataExchange.Client.Manager.IsWorkshop && orderDataExchange.OrderId > 0 && orderDataExchange.PhotoOrderId > 0 && orderDataExchange.PropertyOrder.OrderHasPackAndPhotographyOrFloorplanInsideThePack())
             {
-                //Logger.Warn("Check to see if we can Approve Order: " + orderDataExchange.OrderId + " -- " + orderDataExchange.PhotoOrderId);
                 OrderProcessor.GenerateApprovePhotoPackOrderQueue(orderDataExchange.OrderId);
             }
         }

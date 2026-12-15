@@ -1555,7 +1555,7 @@ namespace Abc.OnlineBL.Service.Implementation
             }
             catch (Exception ex)
             {
-                string message = string.Format("Error occured in 'RemoveAllProductGroupFile'. productGroupId:{0}", productGroupId);
+                string message = string.Format("Error occured in 'RemoveAllProductGroupFile'. productGroupId: {0}", productGroupId);
                 Logger.Exception(ex, message);
                 throw;
             }
@@ -1712,7 +1712,7 @@ namespace Abc.OnlineBL.Service.Implementation
             }
             catch (Exception ex)
             {
-                string message = string.Format("Error occured in 'GetGroupImageByFileName'. fileName:{0}", fileName);
+                string message = string.Format("Error occured in 'GetGroupImageByFileName'. fileName: {0}", fileName);
                 Logger.Exception(ex, message);
                 throw;
             }
@@ -1994,7 +1994,7 @@ namespace Abc.OnlineBL.Service.Implementation
             }
             catch (Exception ex)
             {
-                string message = string.Format("Error occured in 'GetPDFTemplate'. sizeCode:{0} frameType:{1} orientation:{2}", sizeCode, frameType, orientation);
+                string message = string.Format("Error occured in 'GetPDFTemplate'. sizeCode:{0} frameType: {1} orientation: {2}", sizeCode, frameType, orientation);
                 Logger.Exception(ex, message);
                 throw;
             }

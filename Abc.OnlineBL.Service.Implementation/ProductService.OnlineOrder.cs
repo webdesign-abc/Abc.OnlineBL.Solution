@@ -36,7 +36,6 @@ namespace Abc.OnlineBL.Service.Implementation
 
 				bool isWorkshop = false;
                 bool showPriceOnWeb = false;
-               
 
 				Client cl = ctx.Clients.SingleOrDefault(c => c.ClientID == clientId);
 
@@ -277,14 +276,6 @@ namespace Abc.OnlineBL.Service.Implementation
                         }
                     }
                 }
-                //custom price list name rule
-                //if (!string.IsNullOrEmpty(product.CustomDescription))
-                //{
-                //    op.CustomDesc = product.CustomDescription;
-                //    //replace product name with custom name
-                //    op.ProductName = op.CustomDesc;
-                //    op.WebFriendlyName = op.CustomDesc;
-                //}
             }
         }
 

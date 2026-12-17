@@ -76,28 +76,6 @@ namespace Abc.OnlineBL.Service.Implementation
 						model.WebFriendlyName = model.CustomDesc;
 					}
 				}
-				else
-				{
-					//Need to display price from ProductPricing where pricingid = pricelist.pricingid and productid = pro.productid
-					//Not enable due to incomplete product pricing info
-
-					//var priceList = (from p in ctx.PriceLists
-					//                 where p.PriceListID == priceListId
-					//                 select p).FirstOrDefault();
-					//if (priceList != null)
-					//{
-					//    var productPricing = product.ProductPricings.Where(p => p.PricingID == priceList.PricingID).FirstOrDefault();
-					//    if (productPricing != null)
-					//    {
-					//        if (product.ApplyGST)
-					//        {
-					//            productPricing.Price = productPricing.Price * new Decimal(ServiceConfig.GST);
-					//        }
-					//        model.PriceDisplay = "$" + productPricing.Price.ToString("F");
-					//        model.ProductPrice = productPricing.Price;
-					//    }
-					//}
-				}
 			}
 
 			//load attributes

@@ -8516,7 +8516,6 @@ namespace Abc.OnlineBL.Service.Implementation
                     }
                     if (od.OnHold.HasValue && od.Client.GroupId == ClientGroupSettings.OxbridgePropertyGroup)
                     {
-                        //ctx.FrontOffice_ServiceQueueAdd("OrderNeedApproval", "OrderID=" + orderID, 0, 1, "support@oxbridge.com.au", null, null, "webdesign@photosigns.com.au", "Express_ApproveJob", 2);
                         ctx.FrontOffice_ServiceQueueAdd("OrderNeedApproval", "OrderID=" + orderID, 0, 1, "webdesign@photosigns.com.au", null, null, null, "Express_ApproveJob", 2);
 
                         Logger.Warn("group: " + od.Client.GroupId);
@@ -8702,7 +8701,7 @@ namespace Abc.OnlineBL.Service.Implementation
 
                                         if (sendJobsheet)
                                         {
-                                            ctx.FrontOffice_ServiceQueueAdd("PrintJobsheet", "OrderID=" + orderID, 0, 2, null, @"\\adbb\stockboarddepot", null, null, "Online Order Processor", 2);
+                                            ctx.FrontOffice_ServiceQueueAdd("PrintJobsheet", "OrderID=" + orderID, 0, 2, null, @"\\adbb\HP-Boards", null, null, "Online Order Processor", 2);
                                         }
                                         else
                                         {

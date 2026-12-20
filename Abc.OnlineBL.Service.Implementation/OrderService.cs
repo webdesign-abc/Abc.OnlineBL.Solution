@@ -4355,7 +4355,7 @@ namespace Abc.OnlineBL.Service.Implementation
 
                     foreach (string fileName in fileList)
                     {
-                        if (clientID == 19812 || clientID == 20379)
+                        if (clientID == 20379)
                         {
                             if (!string.IsNullOrEmpty(fileName) && fileName.ToLower().Contains("_br"))
                             {
@@ -4556,7 +4556,7 @@ namespace Abc.OnlineBL.Service.Implementation
             }
             catch (Exception ex)
             {
-                string message = string.Format("Error occured in 'IsSBErectionDetailsApplicable'. stockboardOrderID:{0}", stockboardOrderID);
+                string message = string.Format("Error occured in 'IsSBErectionDetailsApplicable'. stockboardOrderID: {0}", stockboardOrderID);
                 Logger.Exception(ex, message);
                 throw;
             }
@@ -4613,7 +4613,7 @@ namespace Abc.OnlineBL.Service.Implementation
                             prefErectionDate = "On or After " + prefDate.Value.ToString("dd/MM/yyyy");
                     }
 
-                    //ROnlineBLe an Event to send email notification to Admin
+                    // an Event to send email notification to Admin
                     int eventID = EventSettings.ErectionNotesChanged;
                     string sub = "Abc Notification: Erection Notes Changed for Job No " + od.OrderID;
                     string xmlData = @"<EVENT>
@@ -4637,7 +4637,7 @@ namespace Abc.OnlineBL.Service.Implementation
             }
             catch (Exception ex)
             {
-                string messages = string.Format("Error occured in 'AddStockBoardErectionDetails'. orderID:{0}", orderID);
+                string messages = string.Format("Error occured in 'AddStockBoardErectionDetails'. orderID: {0}", orderID);
                 Logger.Exception(ex, messages);
                 throw;
             }
@@ -4672,7 +4672,7 @@ namespace Abc.OnlineBL.Service.Implementation
             }
             catch (Exception ex)
             {
-                string message = string.Format("Error occured in 'IsStockBoardRemovalDetailsApplicable'. stockboardOrderID:{0}", stockboardOrderID);
+                string message = string.Format("Error occured in 'IsStockBoardRemovalDetailsApplicable'. stockboardOrderID: {0}", stockboardOrderID);
                 Logger.Exception(ex, message);
                 throw;
             }
@@ -4735,7 +4735,7 @@ namespace Abc.OnlineBL.Service.Implementation
             }
             catch (Exception ex)
             {
-                string messages = string.Format("Error occured in 'AddStockBoardRemovalDetails'. orderID:{0}", orderID);
+                string messages = string.Format("Error occured in 'AddStockBoardRemovalDetails'. orderID: {0}", orderID);
                 Logger.Exception(ex, messages);
                 throw;
             }

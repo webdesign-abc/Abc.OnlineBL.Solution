@@ -155,10 +155,6 @@ namespace Abc.OnlineBL.Service.Implementation
 						model.WebFriendlyName = model.CustomDesc;
 					}
 				}
-				else
-				{
-
-				}
 			}
 
 			//load attributes

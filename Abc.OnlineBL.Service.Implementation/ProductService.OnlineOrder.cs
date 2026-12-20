@@ -516,8 +516,6 @@ namespace Abc.OnlineBL.Service.Implementation
                 {
                     //product xml has precedence, then category xml config
                     onlineProduct.XmlConfig = dbProduct.ProductFormConfig;
-                    //if (string.IsNullOrEmpty(onlineProduct.XmlConfig)) //else lets try category level config
-                    //    onlineProduct.XmlConfig = dbProduct.OnlineOrderCategory.XmlFormConfig;
 
                     if (string.IsNullOrEmpty(onlineProduct.XmlConfig)) //else lets try category level config
                     {
@@ -675,7 +673,6 @@ namespace Abc.OnlineBL.Service.Implementation
             loadOptions.Add(EntityRelations.Product_To_ProductType);
             loadOptions.Add(EntityRelations.Product_To_ProductPricings);
             loadOptions.Add(EntityRelations.AOP_TemplateProduct_To_AOP_Template);
-            //loadOptions.Add(EntityRelations.AOP_TemplateProduct_To_AOP_DocumentPolicy);
             OnlineProductHelper helper = new OnlineProductHelper();
 
             var groupId = 0;

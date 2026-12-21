@@ -4770,7 +4770,7 @@ namespace Abc.OnlineBL.Service.Implementation
             }
             catch (Exception ex)
             {
-                string message = string.Format("Error occured in 'IsRequestForStockBoardRemovalApplicable'. orderID:{0}", orderID);
+                string message = string.Format("Error occured in 'IsRequestForStockBoardRemovalApplicable'. orderID: {0}", orderID);
                 Logger.Exception(ex, message);
                 throw;
             }
@@ -4819,7 +4819,7 @@ namespace Abc.OnlineBL.Service.Implementation
             }
             catch (Exception ex)
             {
-                string messages = string.Format("Error occured in 'RequestStockBoardRemoval'. orderID:{0}", orderID);
+                string messages = string.Format("Error occured in 'RequestStockBoardRemoval'. orderID: {0}", orderID);
                 Logger.Exception(ex, messages);
                 throw;
             }
@@ -4918,7 +4918,7 @@ namespace Abc.OnlineBL.Service.Implementation
             }
             catch (Exception ex)
             {
-                string message = string.Format("Error occured in 'PropertyOrdersHasBoardOrStockBoard'. propertyID:{0}", propertyID);
+                string message = string.Format("Error occured in 'PropertyOrdersHasBoardOrStockBoard'. propertyID: {0}", propertyID);
                 Logger.Exception(ex, message);
                 throw;
             }
@@ -4966,7 +4966,7 @@ namespace Abc.OnlineBL.Service.Implementation
             }
             catch (Exception ex)
             {
-                string message = string.Format("Error occured in 'GetAllNotesByOrderID'. orderID:{0}", orderID);
+                string message = string.Format("Error occured in 'GetAllNotesByOrderID'. orderID: {0}", orderID);
                 Logger.Exception(ex, message);
                 throw;
             }
@@ -5007,7 +5007,7 @@ namespace Abc.OnlineBL.Service.Implementation
             }
             catch (Exception ex)
             {
-                string message = string.Format("Error occured in 'GetPrefereredErectionTypeAndDate'. orderID:{0}", orderID);
+                string message = string.Format("Error occured in 'GetPrefereredErectionTypeAndDate'. orderID: {0}", orderID);
                 Logger.Exception(ex, message);
                 throw;
             }
@@ -5048,7 +5048,7 @@ namespace Abc.OnlineBL.Service.Implementation
             }
             catch (Exception ex)
             {
-                string message = string.Format("Error occured in 'GetPrefereredRemovalTypeAndDate'. orderID:{0}", orderID);
+                string message = string.Format("Error occured in 'GetPrefereredRemovalTypeAndDate'. orderID: {0}", orderID);
                 Logger.Exception(ex, message);
                 throw;
             }

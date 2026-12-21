@@ -727,17 +727,6 @@ namespace Abc.OnlineBL.Service.Implementation
                     //lets create the equivanet model object
                     OnlineProduct model = helper.SettingupOnlineProduct(groupId, clientId, ctx, product, new OnlineProduct(), returnDIYOnly, cl.PriceListID, false, tempTP, corporateTemplates);
 
-                    //Check if client has their own available template
-                    //if (returnDIYOnly && clientHasOwnAvailableTemplate &&
-                    //    ((product.TypeID == ProductTypes.BillBoard && (string.IsNullOrEmpty(product.ContentType)
-                    //                                                    || !product.ContentType.Contains("Community Board")))
-                    //    || product.TypeID == ProductTypes.Brochure || product.TypeID == ProductTypes.WindowCard))
-                    //{
-                    //    //check if Product has their own template otherwise continue
-                    //    if (helper.ProductDoesNotHasMatchClientDIYTemplates(groupId, clientId, product, model, tempTP))
-                    //        continue;
-                    //}
-
                     //packages
                     if (categoryId == CategoryTypes.Packages)
                     {

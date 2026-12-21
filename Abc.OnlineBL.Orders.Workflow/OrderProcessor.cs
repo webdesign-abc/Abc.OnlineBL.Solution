@@ -4135,7 +4135,6 @@ namespace Abc.OnlineBL.Orders.Workflow
             {
                 string message = string.Format("Error occured in 'GenerateNewOverlayStickerOrderEvent'");
                 Logger.Exception(ex, message);
-                //throw;
             }
         }
         #endregion
@@ -4160,7 +4159,7 @@ namespace Abc.OnlineBL.Orders.Workflow
             {
                 string message = string.Format("Error occured in 'GenerateNewCorfluteOrderEvent'");
                 Logger.Exception(ex, message);
-                throw;
+                //throw;
             }
         }
         #endregion

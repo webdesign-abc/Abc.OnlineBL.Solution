@@ -1330,7 +1330,7 @@ namespace Abc.OnlineBL.Service.Implementation
             catch (Exception ex)
             {
                 string options = DataLoadOptionsUtility.GetOptionsInString(loadOptions);
-                Logger.Exception(ex, "Error occured in 'GetProductGroupDescriptionById'. ProductGroupId:{0}. LoadOptions:{1}", productGroupId, options);
+                Logger.Exception(ex, "Error occured in 'GetProductGroupDescriptionById'. ProductGroupId: {0}. LoadOptions: {1}", productGroupId, options);
                 throw;
             }
         }
@@ -1368,7 +1368,7 @@ namespace Abc.OnlineBL.Service.Implementation
             }
             catch (Exception ex)
             {
-                string message = string.Format("Error occured in 'GetProductGroupFileList'. productGroupId:{0}", productGroupId);
+                string message = string.Format("Error occured in 'GetProductGroupFileList'. productGroupId: {0}", productGroupId);
                 Logger.Exception(ex, message);
                 throw;
             }
@@ -1413,7 +1413,7 @@ namespace Abc.OnlineBL.Service.Implementation
             }
             catch (Exception ex)
             {
-                string message = string.Format("Error occured in 'MoveProductGroupFileToRightFolder'. fileName:{0}", fileName);
+                string message = string.Format("Error occured in 'MoveProductGroupFileToRightFolder'. fileName: {0}", fileName);
                 Logger.Exception(ex, message);
                 throw;
             }
@@ -1449,7 +1449,7 @@ namespace Abc.OnlineBL.Service.Implementation
             }
             catch (Exception ex)
             {
-                string message = string.Format("Error occured in 'RemoveProductGroupFile'. fileName:{0}", fileName);
+                string message = string.Format("Error occured in 'RemoveProductGroupFile'. fileName: {0}", fileName);
                 Logger.Exception(ex, message);
                 throw;
             }
@@ -1582,7 +1582,7 @@ namespace Abc.OnlineBL.Service.Implementation
             }
             catch (Exception ex)
             {
-                string message = string.Format("Error occured in 'RemoveAllProductFile'. productId:{0}", productId);
+                string message = string.Format("Error occured in 'RemoveAllProductFile'. productId: {0}", productId);
                 Logger.Exception(ex, message);
                 throw;
             }

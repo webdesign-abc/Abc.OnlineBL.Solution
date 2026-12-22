@@ -93,7 +93,7 @@ namespace Abc.OnlineBL.Service.Implementation
             catch (Exception ex)
             {
                 string options = DataLoadOptionsUtility.GetOptionsInString(loadOptions);
-                Logger.Exception(ex, "Error occured in 'GetProductById'. ProductId:{0}. LoadOptions:{1}", productId, options);
+                Logger.Exception(ex, "Error occured in 'GetProductById'. ProductId: {0}. LoadOptions: {1}", productId, options);
                 throw;
             }
         }
@@ -120,7 +120,7 @@ namespace Abc.OnlineBL.Service.Implementation
             {
                 string message = string.Empty;
                 productIds.ForEach(delegate(int id) { message += string.Format("{0},", id); });
-                Logger.Exception(ex, "Error occured in 'GetProductsByIds'. ProductIds:{0}.", message.TrimEnd(','));
+                Logger.Exception(ex, "Error occured in 'GetProductsByIds'. ProductIds: {0}.", message.TrimEnd(','));
                 throw;
             }
         }
@@ -145,7 +145,7 @@ namespace Abc.OnlineBL.Service.Implementation
             }
             catch (Exception ex)
             {
-                Logger.Exception(ex, "Error occured in 'GetProductsByTypeId'. TypeId:{0}.", typeId);
+                Logger.Exception(ex, "Error occured in 'GetProductsByTypeId'. TypeId: {0}.", typeId);
                 throw;
             }
         }
@@ -170,7 +170,7 @@ namespace Abc.OnlineBL.Service.Implementation
             }
             catch (Exception ex)
             {
-                Logger.Exception(ex, "Error occured in 'GetProductSizeCodeDetailsByProductTypeId'. ProductTypeId:{0}.", productTypeId);
+                Logger.Exception(ex, "Error occured in 'GetProductSizeCodeDetailsByProductTypeId'. ProductTypeId: {0}.", productTypeId);
                 throw;
             }
         }

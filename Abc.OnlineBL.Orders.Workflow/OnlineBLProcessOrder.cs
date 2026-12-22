@@ -1329,7 +1329,6 @@ namespace Abc.OnlineBL.Orders.Workflow
                 {
                     OrderProcessor.GenerateNotifyAccountEvent(rightOrderId);
                 }
-
             }
         }
 

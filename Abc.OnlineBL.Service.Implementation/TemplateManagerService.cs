@@ -790,31 +790,6 @@ namespace Abc.OnlineBL.Service.Implementation
         //    throw new NotImplementedException();
         //}
 
-        //string ITemplateManagerService.GetClientNOfficeNameByClientID(int submittedClientId)
-        //{
-        //    throw new NotImplementedException();
-        //}
-
-        //List<ClientGroup> ITemplateManagerService.GetClientByGrpId(int submittedGrpId)
-        //{
-        //    throw new NotImplementedException();
-        //}
-
-        //Client ITemplateManagerService.GetGrpNClientByClientId(int submittedClientId)
-        //{
-        //    throw new NotImplementedException();
-        //}
-
-        //List<Client> ITemplateManagerService.GetClientsByGrpName(string submittedGrpName)
-        //{
-        //    throw new NotImplementedException();
-        //}
-
-        //List<Client> ITemplateManagerService.GetClientsByOfficeName(string submittedOfficeName)
-        //{
-        //    throw new NotImplementedException();
-        //}
-
         #endregion
     }
         #endregion

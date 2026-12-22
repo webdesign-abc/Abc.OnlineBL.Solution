@@ -264,7 +264,7 @@ namespace Abc.OnlineBL.Service.Implementation
 		#region GetInvalidStateMessage
 		private string GetInvalidStateMessage(string currentState, string nextStateName, string itemType, int itemId, int productTypeId)
 		{
-			string mess = string.Format("Invalid State Transition from '{0}' to '{1}'. ItemType:{2} ItemId:{3}, ProductTypeId:{4}",
+			string mess = string.Format("Invalid State Transition from '{0}' to '{1}'. ItemType: {2} ItemId: {3}, ProductTypeId: {4}",
 				currentState, nextStateName, itemType, itemId, productTypeId);
 			return mess;
 		}
